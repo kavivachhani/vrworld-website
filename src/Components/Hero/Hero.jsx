@@ -1,6 +1,7 @@
-import React from "react";
+
 import HeroPng from "../../assets/hero.png";
 import { BiPlayCircle } from "react-icons/bi";
+import PropTypes from "prop-types";
 
 const Hero = ({ togglePlay }) => {
   return (
@@ -57,6 +58,10 @@ const Hero = ({ togglePlay }) => {
       </div>
     </>
   );
+};
+
+Hero.propTypes = {
+  togglePlay: PropTypes.func.isRequired,
 };
 
 export default Hero;
